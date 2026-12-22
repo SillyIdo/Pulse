@@ -21,7 +21,7 @@
 
 1. Download **Pulse.zip**, unzip it and open `Pulse.exe`.
 2. If Windows says "Windows protected your PC": click **More info**, then **Run anyway**.
-3. Click **Install and start**. From then on Pulse updates itself, never during a game.
+3. Click **Install and start**. From then on Pulse updates itself, even during a game, without getting in your way.
 
 > **Why does Windows warn?** It shows this for any new app without a paid Microsoft-trusted certificate.
 > Every version of Pulse is signed with my own key, and Pulse only installs an update whose signature matches.
