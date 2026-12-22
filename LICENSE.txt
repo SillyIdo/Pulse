@@ -1,0 +1,15 @@
+﻿Pulse - License
+===============
+
+Copyright (c) 2026 SillyIdo
+
+1. Pulse is free. You may use it on as many computers as you like, and share the
+   unchanged file (Pulse.zip or Pulse.exe) with anyone, for free.
+2. You may not sell Pulse, or share a changed copy of it as Pulse.
+3. Pulse comes "as is", without warranty of any kind. The author isn't liable for
+   any damage or loss that comes from using it.
+4. Pulse isn't made by, or connected with, Discord, Spotify, Mashov or Shahaf.
+   It only works with them on your own PC, for you.
+5. Every version is signed with the author's key, and Pulse installs a new version
+   only when that signature matches. Get Pulse only from
+   https://github.com/SillyIdo/Pulse
