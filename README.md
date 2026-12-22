@@ -4,7 +4,7 @@
 
 <h1 align="center">Pulse</h1>
 
-<p align="center">Your music, Discord call, notes and school, in a small island at the top of your screen.</p>
+<p align="center">Your music, Discord call and notes, in a small island at the top of your screen.</p>
 
 <p align="center">
   <a href="https://github.com/SillyIdo/Pulse/releases/latest/download/Pulse.zip"><img src="https://img.shields.io/badge/Download-Pulse.zip-a855f7?style=for-the-badge" alt="Download Pulse.zip"></a>
@@ -16,7 +16,6 @@
 - **Discord profile**: a "Listening to" card like Spotify's, and the artists you played most today.
 - **Discord calls** (optional): who's in your call and who's talking, mute, and private messages.
 - **Notes and reminders** that float above everything, even games.
-- **School** (Israel): your timetable, changes and tests from Shahaf (and Mashov, if you want).
 
 ## Install
 
@@ -29,4 +28,4 @@
 
 Needs Windows 10 (1903 or newer) or Windows 11, and the Discord desktop app.
 
-Free to use and share ([license](LICENSE.txt)). Not made by, or connected with, Discord, Spotify, Mashov or Shahaf.
+Free to use and share ([license](LICENSE.txt)). Not made by, or connected with, Discord or Spotify.
