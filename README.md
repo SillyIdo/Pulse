@@ -16,7 +16,7 @@
 - **Discord profile**: a "Listening to" card like Spotify's, and the artists you played most today.
 - **Discord calls** (optional): who's in your call and who's talking, mute, and private messages.
 - **Notes and reminders** that float above everything, even games.
-- **Plugins** (optional): add only what you need from the built-in store: school timetables, grades and homework (Israel: Mashov, Shahaf, Smart School), weather, a morning brief, your week in one picture, Red Alert sirens for your area (Israel), a CS2 live score, a ping monitor, alerts on your phone, and a fix for text typed in the wrong keyboard language.
+- **Plugins** (optional): add only what you need from the built-in store: school timetables, grades and homework (Israel: Mashov, Shahaf, Smart School), weather, a morning brief, your week in one picture, Red Alert sirens for your area (Israel), a CS2 live score, a ping monitor, alerts on your phone, a translator for text in any app, and a fix for text typed in the wrong keyboard language.
 
 ## Install
 
