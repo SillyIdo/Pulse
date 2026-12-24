@@ -10,14 +10,20 @@
   <a href="https://github.com/SillyIdo/Pulse/releases/latest/download/Pulse.zip"><img src="https://img.shields.io/badge/Download-Pulse.zip-a855f7?style=for-the-badge" alt="Download Pulse.zip"></a>
 </p>
 
+<p align="center">
+  <img src="preview.png" width="880" alt="Pulse: the island's music player and the plugin store">
+</p>
+
+<p align="center">A night-violet look: dark glass on a softly glowing sky, purple for what's on, and motion that stays out of your way (and goes still in games).</p>
+
 ## What's inside
 
-- **Music**: the song that's playing and its lyrics, in the island. Scroll over it to change the volume.
+- **Music**: the song that's playing and its lyrics, in the island, with shuffle, repeat and waves in the album's colour. Scroll over it to change the volume.
 - **Recently played**: the songs you listened to lately, with their covers. Click one to find it on Spotify. The list stays on your PC.
 - **Discord profile**: a "Listening to" card like Spotify's, and the artists you played most today.
 - **Discord calls** (optional): who's in your call and who's talking, mute, and private messages.
-- **Notes and reminders** that float above everything, even games.
-- **Plugins** (optional): add only what you need from the built-in store: school timetables, grades and homework (Israel: Mashov, Shahaf, Smart School), weather, a morning brief, your week in one picture, Red Alert sirens for your area (Israel), a CS2 live score, a ping monitor, alerts on your phone, a translator for text in any app, and a fix for text typed in the wrong keyboard language.
+- **Notes and reminders** that float above everything, even games. Flag the important ones and they come first.
+- **Plugins** (optional): add only what you need from the built-in store: school timetables, grades and homework (Israel: Mashov, Shahaf, Smart School), weather, a morning brief, your week in one picture, Red Alert sirens for your area (Israel), a CS2 live score, a ping monitor, alerts on your phone, a translator for text in any app, and a fix for text typed in the wrong keyboard language. Search the store, and pause a plugin any time without losing its settings.
 
 ## Install
 
