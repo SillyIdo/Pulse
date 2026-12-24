@@ -13,6 +13,7 @@
 ## What's inside
 
 - **Music**: the song that's playing and its lyrics, in the island. Scroll over it to change the volume.
+- **Recently played**: the songs you listened to lately, with their covers. Click one to find it on Spotify. The list stays on your PC.
 - **Discord profile**: a "Listening to" card like Spotify's, and the artists you played most today.
 - **Discord calls** (optional): who's in your call and who's talking, mute, and private messages.
 - **Notes and reminders** that float above everything, even games.
