@@ -65,11 +65,16 @@ Extras you add from the store inside Pulse. Take only what you want, and pause o
 | Your day | **Weather** | Your city on the island, and a heads-up before the rain. |
 |  | **Daily Brief** | One card each morning, with everything about your day. |
 |  | **Pulse Recap** | Your games, artists, calls and tasks, every week. |
+|  | **Birthdays** | A reminder the day before, and on the day. |
 | Gaming | **CS2 Live** | Your match on the island, while you play it. |
 |  | **Ping Monitor** | Says when your connection goes bad, and why. |
+|  | **Free Games** | Says when a game is free to keep. |
+|  | **Wishlist Deals** | Says when a game you want goes on sale. |
 | School | **Subject Links** | Classroom, Zoom or Teams, right in the lesson. |
 | Your phone | **Phone Alerts** | Reminders and alerts, on your phone too. |
 | Tools | **Translator** | Translates what you type, paste or select, in any app. |
+|  | **Muted Alert** | Says when you're talking while muted. |
+|  | **Battery Watch** | Says when your mouse, headset or controller is running low. |
 | Israel | **Red Alert** | Home Front Command alerts for your areas, over anything. |
 |  | **Mashov** | Your timetable, homework and grades. |
 |  | **Shahaf** | Your class's timetable, changes and tests. |
