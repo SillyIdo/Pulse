@@ -4,38 +4,111 @@
 
 <h1 align="center">Pulse</h1>
 
-<p align="center">Your music, Discord call and notes, in a small island at the top of your screen.</p>
+<p align="center">
+  Your music, Discord call and notes,<br>
+  in a small island at the top of your screen.
+</p>
 
 <p align="center">
   <a href="https://github.com/SillyIdo/Pulse/releases/latest/download/Pulse.zip"><img src="https://img.shields.io/badge/Download-Pulse.zip-a855f7?style=for-the-badge" alt="Download Pulse.zip"></a>
 </p>
 
 <p align="center">
-  <img src="preview.png" width="880" alt="Pulse: the island's music player and the plugin store">
+  Free, for Windows 10 and 11
 </p>
 
-<p align="center">Clear glass over the light of the song you're hearing, and motion that stays out of your way (and goes still in games).</p>
+<p align="center">
+  <img src="pictures/island.jpg" width="880" alt="The island, open on a Discord call, on a song with its lyrics, and on the volume of every app">
+</p>
 
-## What's inside
+## What it does
 
-- **The island**: small and out of the way until you click it. In a call it shows who's talking and for how long you've been in it.
-- **Music**: the song that's playing and its lyrics, in the island, with shuffle, repeat and waves in the album's colour. Scroll over it to change the volume. In a call it can get quieter when you talk, when friends talk, both, or never.
-- **Recently played**: the songs you listened to lately, with their covers. Click one to find it on Spotify. The list stays on your PC.
-- **Discord profile**: a "Listening to" card like Spotify's, and the artists you played most today.
-- **Discord calls** (optional): who's in your call and who's talking, mute, and private messages.
-- **Notes and reminders** that float above everything, even games. Flag the important ones and they come first.
-- **Lyrics Wall** (a plugin): double-click the song's name and your desktop becomes the song you're hearing, with every word as it's sung.
-- **Plugins** (optional): add only what you need from the built-in store: school timetables, grades and homework (Israel: Mashov, Shahaf, Smart School), weather, a morning brief, your week in one picture, Red Alert sirens for your area (Israel), a CS2 live score, a ping monitor, alerts on your phone, a translator for text in any app, and a fix for text typed in the wrong keyboard language. Search the store, and pause a plugin any time without losing its settings.
+### The island
+
+- Small and out of your way. Click it, and it opens.
+- Takes its colours from the cover of the song you're hearing.
+- Goes still while you play.
+
+### Music
+
+- The song that's playing, with its lyrics.
+- Play, skip, shuffle and repeat, right from the island.
+- Scroll over the island to change the volume.
+- **Recently played:** your last songs, with their covers. The list stays on your PC.
+
+### Discord
+
+- **On your profile:** a "Listening to" card, and the artists you played most today.
+- **In a call:** who's there, who's talking, and a mute button.
+- **Private messages** show up on the island.
+- Music can get quieter by itself when someone talks.
+
+Calls and messages are optional, and need a one-time setup of about 2 minutes.
+
+### Notes and reminders
+
+- Notes that float above everything, even games.
+- Reminders at the time you pick.
+- Flag what's important, and it comes first.
+
+### Volume
+
+- Every app's volume in one place: your game, Discord, music and browser.
+
+## Plugins
+
+Extras you add from the store inside Pulse. Take only what you want, and pause or remove it any time.
+
+| | Plugin | What it does |
+|:--|:--|:--|
+| Music | **Lyrics Wall** | Your desktop becomes the song you're hearing. |
+| Your day | **Weather** | Your city on the island, and a heads-up before the rain. |
+|  | **Daily Brief** | One card each morning, with everything about your day. |
+|  | **Pulse Recap** | Your games, artists, calls and tasks, every week. |
+| Gaming | **CS2 Live** | Your match on the island, while you play it. |
+|  | **Ping Monitor** | Says when your connection goes bad, and why. |
+| School | **Subject Links** | Classroom, Zoom or Teams, right in the lesson. |
+| Your phone | **Phone Alerts** | Reminders and alerts, on your phone too. |
+| Tools | **Translator** | Translates what you type, paste or select, in any app. |
+| Israel | **Red Alert** | Home Front Command alerts for your areas, over anything. |
+|  | **Mashov** | Your timetable, homework and grades. |
+|  | **Shahaf** | Your class's timetable, changes and tests. |
+|  | **Smart School** | Webtop in its own window, one click away. |
+
+The Israel shelf shows up only on PCs in Israel.
+
+### Lyrics Wall
+
+Double-click the song's name, and every word appears on your desktop as it's sung.
+
+<p align="center">
+  <img src="pictures/lyrics-wall.jpg" width="880" alt="Lyrics Wall: four songs, each with its own look on the desktop">
+</p>
 
 ## Install
 
-1. Download **Pulse.zip**, unzip it and open `Pulse.exe`.
-2. If Windows says "Windows protected your PC": click **More info**, then **Run anyway**.
-3. Click **Install and start**. From then on Pulse updates itself, even during a game, without getting in your way.
+1. [Download Pulse.zip](https://github.com/SillyIdo/Pulse/releases/latest/download/Pulse.zip) and unzip it.
+2. Open `Pulse.exe`.
+3. Click **Install and start**.
 
-> **Why does Windows warn?** It shows this for any new app without a paid Microsoft-trusted certificate.
-> Every version of Pulse is signed with my own key, and Pulse only installs an update whose signature matches.
+That's it. From then on, Pulse updates itself.
 
-Needs Windows 10 (1903 or newer) or Windows 11, and the Discord desktop app.
+### Windows says "Windows protected your PC"?
 
-Free to use. © 2026 sillyIdo, all rights reserved ([license](LICENSE.txt)): share the link, not a copy. Not made by, or connected with, Discord, Spotify, Valve, Israel's Home Front Command or any of the school systems.
+Click **More info**, then **Run anyway**.
+
+Windows shows this for any new app without a paid certificate.
+Every version of Pulse is signed with my own key, and Pulse installs an update only if the signature matches.
+
+### What you need
+
+- Windows 11, or Windows 10 (version 1903 or newer).
+- The Discord desktop app, for the Discord parts.
+
+## License
+
+© 2026 sillyIdo. All rights reserved.
+
+Pulse is free to use. Please share the link, not a copy. The full text is in the [license](LICENSE.txt).
+
+<sub>Pulse isn't made by, or connected with, Discord, Spotify, Valve, Israel's Home Front Command or any of the school systems.</sub>
