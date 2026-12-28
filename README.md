@@ -86,10 +86,12 @@ The Israel shelf shows up only on PCs in Israel.
 
 Double-click the song's name, and every word appears on your desktop as it's sung.
 
+Every kind of song has its own look. Words about stars become constellations, love songs circle a beating heart, rap is sprayed on a brick wall, and summer songs are written in the sand.
+
 Your windows on the main screen step aside, and come back when you turn it off.
 
 <p align="center">
-  <img src="pictures/lyrics-wall.jpg" width="880" alt="Lyrics Wall: four songs, each with its own look on the desktop">
+  <img src="pictures/lyrics-wall.jpg" width="880" alt="Lyrics Wall: nine kinds of songs, each with its own look on the desktop">
 </p>
 
 ## Install
