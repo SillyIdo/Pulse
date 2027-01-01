@@ -43,7 +43,9 @@
 - **Private messages** show up on the island.
 - Music can get quieter by itself when someone talks.
 
-Calls and messages are optional, and need a one-time setup of about 2 minutes.
+Calls and messages are optional, and there's nothing to set up: turn them on, and Pulse shows your call. It never reads your chats.
+
+A one-time setup of about 2 minutes adds a volume for each friend, and quieter music in every call.
 
 ### Notes and reminders
 
@@ -86,7 +88,7 @@ The Israel shelf shows up only on PCs in Israel.
 
 Double-click the song's name, and every word appears on your desktop as it's sung.
 
-Every kind of song has its own look. Words about stars become constellations, love songs circle a beating heart, rap is sprayed on a brick wall, and summer songs are written in the sand.
+Every kind of song has its own place. A drive through the city at night, roses for a love song, rain on the window for a sad one, and a volcano for an angry one.
 
 Your windows on the main screen step aside, and come back when you turn it off.
 
